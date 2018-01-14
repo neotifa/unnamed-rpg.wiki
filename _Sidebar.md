@@ -1,4 +1,4 @@
-* About
+* [About the Project](https://github.com/neotifa/unnamed-rpg/wiki/About-the-Project)
 * Kingdoms
   * Kingdom 1
   * Kingdom 2
