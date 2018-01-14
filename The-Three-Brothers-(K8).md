@@ -19,15 +19,12 @@
     * Pumpkin
   * Animal:
     * Crab
-    * Lobster
     * Cod
     * Catfish
-    * Tuna
-    * Sunfish
-    * Blowfish
-    * Eel
     * Clam
-    * Mussels
+    * Pig
+    * Horses
+    * Cow
   * Mineral: 
     * Salt
     * oil
