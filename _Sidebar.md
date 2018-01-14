@@ -1,2 +1,29 @@
 * Kingdoms
   * Kingdom 1
+  * Kingdom 2
+  * Kingdom 3
+  * Kingdom 4
+  * Kingdom 5
+  * Kingdom 6
+  * Floating Isles - Kingdom 7
+  * The Three Brothers - Kingdom 8
+  * Kingdom 9
+  * Diamond Island - Kingdom 10
+  * Kingdom 11
+  * Kingdom 12
+* Cities/Outposts
+  * City 1
+  * City 2
+  * City 3
+  * City 4
+  * City 5
+  * City 6
+  * City 7
+  * City 8
+  * City 9
+  * City 10
+  * City 11
+  * City 12
+  * City 13
+  * City 14
+  * City 15
