@@ -8,7 +8,7 @@
   * Kingdom 5
   * Kingdom 6
   * [The Floating Isles - K7](https://github.com/neotifa/unnamed-rpg/wiki/The-Floating-Isles-(K7))
-  * The Three Brothers - Kingdom 8
+  * [The Three Brothers - K8](https://github.com/neotifa/unnamed-rpg/wiki/The-Three-Brothers-(K8))
   * Kingdom 9
   * Diamond Island - Kingdom 10
   * Kingdom 11
