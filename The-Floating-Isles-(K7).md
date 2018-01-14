@@ -1,6 +1,6 @@
 # The Floating Isles 
 (Kingdom 7 on map)
-[insert pic here]
+![Floating Isles Map](https://i.imgur.com/kjlb1V3.jpg)
 
 ## Terrain
 * Type (main): Archipelago (16 islands)
