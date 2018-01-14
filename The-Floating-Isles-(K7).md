@@ -3,7 +3,7 @@
 [insert pic here]
 
 ## Terrain
-* Type (main): Archipelago (15 islands)
+* Type (main): Archipelago (16 islands)
 * Subtypes: Woods, canyon, mountains
 * Weather: Tropical
 
