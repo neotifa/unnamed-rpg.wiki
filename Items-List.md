@@ -15,7 +15,7 @@
 * Elixir - Fully restores HP and MP
 * Antidote - Removes poison
 
-###
+### Unfriendly
 * Lesser Poison - Causes 5 HP splash damage, 1 HP damage every turn
 * Poison - Causes 20 HP splash damage, then 10 HP damage every turn
 * Greater Poison - Causes 50 HP splash damage, then 30 damage every turn
