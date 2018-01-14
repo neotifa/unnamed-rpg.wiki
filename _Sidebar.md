@@ -1,3 +1,4 @@
+* About
 * Kingdoms
   * Kingdom 1
   * Kingdom 2
