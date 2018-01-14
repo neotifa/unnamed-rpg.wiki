@@ -17,6 +17,7 @@
     * Hibiscus
     * Chilies
     * Coconuts
+    * Cinnamon
   * Animal:
     * Crab
     * Lobster
