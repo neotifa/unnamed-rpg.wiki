@@ -13,18 +13,4 @@
   * Kingdom 11
   * Kingdom 12
 * [Cities/Outposts](https://github.com/neotifa/unnamed-rpg/wiki/Overworld)
-  * City 1
-  * City 2
-  * City 3
-  * City 4
-  * City 5
-  * City 6
-  * City 7
-  * City 8
-  * City 9
-  * City 10
-  * City 11
-  * City 12
-  * City 13
-  * City 14
-  * City 15
+* [Items List](https://github.com/neotifa/unnamed-rpg/wiki/Items-List)
