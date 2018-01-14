@@ -18,6 +18,7 @@
     * Chilies
     * Coconuts
     * Cinnamon
+    * Purple berries
   * Animal:
     * Crab
     * Lobster
