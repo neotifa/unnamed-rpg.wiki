@@ -31,5 +31,10 @@
   * Mineral: 
     * Salt
     * Wood
+    * oil
+* 12 islands connected by bridges or ports
+* Main method of travel is via small boats or canoes
 
 ## History
+
+TBD
