@@ -1,4 +1,4 @@
-[pic]()
+![Overworld](https://i.imgur.com/iIUk7Ok.jpg "overworld")
 
 * 12 Kingdoms
   * Kingdom 1
@@ -29,3 +29,5 @@
   * City 13
   * City 14
   * City 15
+
+![Kingdom Map](https://i.imgur.com/25Fa8TK.jpg "kingdoms")
