@@ -14,3 +14,4 @@
   * Kingdom 12
 * [Cities/Outposts](https://github.com/neotifa/unnamed-rpg/wiki/Overworld)
 * [Items List](https://github.com/neotifa/unnamed-rpg/wiki/Items-List)
+* [Magic List](https://github.com/neotifa/unnamed-rpg/wiki/Magic-List)
