@@ -15,3 +15,4 @@
 * [Cities/Outposts](https://github.com/neotifa/unnamed-rpg/wiki/Overworld)
 * [Items List](https://github.com/neotifa/unnamed-rpg/wiki/Items-List)
 * [Magic List](https://github.com/neotifa/unnamed-rpg/wiki/Magic-List)
+* [Careers List](https://github.com/neotifa/unnamed-rpg/wiki/Careers-List)
