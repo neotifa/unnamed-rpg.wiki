@@ -1,5 +1,5 @@
 * [About the Project](https://github.com/neotifa/unnamed-rpg/wiki/About-the-Project)
-* Kingdoms
+* [Kingdoms](https://github.com/neotifa/unnamed-rpg/wiki/Overworld)
   * Kingdom 1
   * Kingdom 2
   * Kingdom 3
@@ -12,7 +12,7 @@
   * Diamond Island - Kingdom 10
   * Kingdom 11
   * Kingdom 12
-* Cities/Outposts
+* [Cities/Outposts](https://github.com/neotifa/unnamed-rpg/wiki/Overworld)
   * City 1
   * City 2
   * City 3
