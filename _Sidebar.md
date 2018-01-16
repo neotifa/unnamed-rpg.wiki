@@ -2,7 +2,7 @@
 * [Kingdoms](https://github.com/neotifa/unnamed-rpg/wiki/Overworld)
   * Kingdom 1
   * The Kingdom of Iron Stone - Kingdom 2
-  * Kingdom 3
+  * Everdawn - Kingdom 3
   * Dark Wood - Kingdom 4
   * Ravens Claw - Kingdom 5
   * Kingdom 6
